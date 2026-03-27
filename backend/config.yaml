@@ -1,0 +1,29 @@
+camera:
+  device: 0
+  width: 640
+  height: 480
+  fps: 30
+
+processor:
+  default: gesture
+  confidence_threshold: 0.7
+
+robot:
+  controller: mujoco
+  model_path: ../robotics/so-arm101-training/SO-ARM100/Simulation/SO101/so101_new_calib.urdf
+  assets_dir: ../robotics/so-arm101-training/SO-ARM100/Simulation/SO101/assets
+  safety:
+    max_velocity: 0.5
+    joint_limits:
+      - [-3.14159, 3.14159]   # base_rotation
+      - [-1.5708, 1.5708]     # shoulder
+      - [-1.5708, 1.5708]     # elbow
+      - [-1.5708, 1.5708]     # wrist_pitch
+      - [-3.14159, 3.14159]   # wrist_roll
+      - [0.0, 1.0]            # gripper
+
+websocket:
+  frame_quality: 70
+
+gesture_mapping:
+  hold_duration_ms: 500

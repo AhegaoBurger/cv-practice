@@ -1,3 +1,5 @@
+import { VideoFeed } from "./features/video-feed/video-feed";
+
 export default function App() {
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100">
@@ -6,9 +8,7 @@ export default function App() {
         <span className="text-sm text-zinc-500">Loading...</span>
       </header>
       <main className="grid grid-cols-[1fr_320px] grid-rows-[1fr_200px] gap-4 p-4 h-[calc(100vh-57px)]">
-        <div className="rounded-lg border border-zinc-800 bg-zinc-900 flex items-center justify-center text-zinc-600">
-          Camera Feed
-        </div>
+        <VideoFeed />
         <div className="flex flex-col gap-4">
           <div className="rounded-lg border border-zinc-800 bg-zinc-900 p-4">
             <h2 className="text-sm font-medium text-zinc-400 mb-3">Processor</h2>
